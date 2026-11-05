@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lulu's Bond Research · 中美债券市场研究地图</title>
+  <meta name="description" content="Lulu's Bond Research —— 中美债券市场环境对照、债券政策库（逐条附官方来源网址）、科研项目追踪与研究文献框架。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lulu's Bond Research">
+  <meta property="og:title" content="Lulu's Bond Research · 中美债券市场研究地图">
+  <meta property="og:description" content="中美债券市场环境对照 · 债券政策库 · 科研项目 · 文献研究框架">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <p class="eyebrow">BOND RESEARCH ATLAS</p>
+      <h1>Lulu's Bond Research</h1>
+      <p class="brand-cn">债券研究地图 · 中美债券市场框架</p>
+    </div>
+    <div class="status"><span class="dot"></span>公开研究站 · 每周五自动核验政策更新</div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">CHINA · U.S. BOND MARKETS</p>
+        <h2 id="hero-title">一图读懂中美债券市场</h2>
+        <p id="hero-sub" class="hero-sub">以《大国债市》为理解底图：先看两国市场的制度环境与结构，再看政策、项目与文献如何嵌入其中。</p>
+      </div>
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="检索政策、研究主题或关键词"></label>
+    </section>
+    <section class="metrics" id="metrics"></section>
+    <nav class="tabs" aria-label="知识库栏目">
+      <button class="active" data-view="home">市场环境</button>
+      <button data-view="policies">政策库</button>
+      <button data-view="projects">项目追踪</button>
+      <button data-view="literature">文献与研究框架</button>
+      <button data-view="sources">联网资料源</button>
+    </nav>
+    <section id="content" class="content" aria-live="polite"></section>
+  </main>
+  <footer>Lulu's Bond Research · 中美债券市场框架 · 政策来源网址逐条联网核验 · 文献 DOI 逐条核实</footer>
+  <script src="app.js"></script>
+</body>
+</html>

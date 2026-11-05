@@ -1,0 +1,499 @@
+[
+  {
+    "block": "一级发行定价",
+    "layer": "第一层 · 研究对象",
+    "items": [
+      {
+        "authors": "Hale, G., & Santos, J. A. C.",
+        "year": "2009",
+        "journal": "Journal of Financial Economics",
+        "title_en": "Do banks price their informational monopoly?",
+        "citation": "Hale和Santos（2009, JFE）",
+        "doi": "10.1016/j.jfineco.2008.08.003"
+      },
+      {
+        "authors": "Ding, Y., Xiong, W., & Zhang, J.",
+        "year": "2022",
+        "journal": "Journal of Financial Economics",
+        "title_en": "Issuance overpricing of China's corporate debt securities",
+        "citation": "Ding等（2022, JFE）",
+        "doi": "10.1016/j.jfineco.2021.06.010"
+      }
+    ]
+  },
+  {
+    "block": "二级交易定价",
+    "layer": "第一层 · 研究对象",
+    "items": [
+      {
+        "authors": "Bao, J., Pan, J., & Wang, J.",
+        "year": "2011",
+        "journal": "Journal of Finance",
+        "title_en": "The illiquidity of corporate bonds",
+        "citation": "Bao等（2011, JF）",
+        "doi": "10.1111/j.1540-6261.2011.01655.x"
+      },
+      {
+        "authors": "Chen, H., Chen, Z., He, Z., Liu, J., & Xie, R.",
+        "year": "2023",
+        "journal": "Journal of Finance",
+        "title_en": "Pledgeability and asset prices: Evidence from the Chinese corporate bond markets",
+        "citation": "Chen等（2023, JF）",
+        "doi": "10.1111/jofi.13266"
+      }
+    ]
+  },
+  {
+    "block": "一二级价差（定价效率）",
+    "layer": "第一层 · 研究对象",
+    "items": [
+      {
+        "authors": "Goldstein, I., et al.",
+        "year": "2021",
+        "journal": "—",
+        "title_en": "（债券一二级价差/定价效率相关，待核实具体篇目）",
+        "citation": "Goldstein等（2021）",
+        "doi": "10.2139/ssrn.1022356",
+        "note": "SSRN工作论文（Goldstein, Hotchkiss & Nikolova, Dealer Behavior and the Trading of Newly Issued Corporate Bonds），未见正式期刊DOI"
+      },
+      {
+        "authors": "邓伟、张荣、余明桂",
+        "year": "2025",
+        "journal": "管理世界",
+        "title_en": null,
+        "citation": "邓伟等（2025，管理世界）",
+        "doi": "10.19744/j.cnki.11-1235/f.2025.0116"
+      }
+    ]
+  },
+  {
+    "block": "宏观与不确定性 · 经济政策不确定性",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "王永钦、刘红劭",
+        "year": "2024",
+        "journal": "管理世界",
+        "title_en": null,
+        "citation": "王永钦和刘红劭（2024，管理世界）",
+        "doi": "10.19744/j.cnki.11-1235/f.2024.0056"
+      }
+    ]
+  },
+  {
+    "block": "宏观与不确定性 · 新型货币政策与抵押品",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "王永钦、徐鸿恂",
+        "year": "2019",
+        "journal": "金融研究",
+        "title_en": null,
+        "citation": "王永钦和徐鸿恂（2019，金融研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "王永钦、吴娴",
+        "year": "2019",
+        "journal": "经济研究",
+        "title_en": null,
+        "citation": "王永钦和吴娴（2019，经济研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "Chen, H., Chen, Z., He, Z., Liu, J., & Xie, R.",
+        "year": "2023",
+        "journal": "Journal of Finance",
+        "title_en": "Pledgeability and asset prices: Evidence from the Chinese corporate bond markets",
+        "citation": "Chen等（2023, JF）",
+        "doi": "10.1111/jofi.13266"
+      }
+    ]
+  },
+  {
+    "block": "宏观与不确定性 · 地缘政治风险",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "Longstaff, F. A., & Schwartz, E. S.",
+        "year": "1995",
+        "journal": "Journal of Finance",
+        "title_en": "A simple approach to valuing risky fixed and floating rate debt",
+        "citation": "Longstaff和Schwartz（1995, JF）",
+        "doi": "10.1111/j.1540-6261.1995.tb04037.x"
+      },
+      {
+        "authors": "王永钦、刘红劭",
+        "year": "2024",
+        "journal": "管理世界",
+        "title_en": null,
+        "citation": "王永钦和刘红劭（2024，管理世界）",
+        "doi": "10.19744/j.cnki.11-1235/f.2024.0056"
+      }
+    ]
+  },
+  {
+    "block": "发行制度 · 注册制",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "林晚发、郭雅婷、杨大宇、刘颖斐",
+        "year": "2025",
+        "journal": "经济研究",
+        "title_en": null,
+        "citation": "林晚发等（2025，经济研究）",
+        "doi": "10.19744/j.cnki.11-1235/f.2025.0131"
+      },
+      {
+        "authors": "黄继承、朱光顺",
+        "year": "2024",
+        "journal": "经济研究",
+        "title_en": null,
+        "citation": "黄继承和朱光顺（2024，经济研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      }
+    ]
+  },
+  {
+    "block": "发行制度 · 簿记建档新规",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "邓伟、张荣、余明桂",
+        "year": "2025",
+        "journal": "管理世界",
+        "title_en": null,
+        "citation": "邓伟等（2025，管理世界）",
+        "doi": "10.19744/j.cnki.11-1235/f.2025.0116"
+      }
+    ]
+  },
+  {
+    "block": "监管制度 · 打破刚兑",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "Mo, G., Gao, Z., & Zhou, L.",
+        "year": "2021",
+        "journal": "Journal of Banking & Finance",
+        "title_en": "China's no-bailout reform: Impact on bond yields and rating standards",
+        "citation": "Mo等（2021, JBF）",
+        "doi": "10.1016/j.jbankfin.2021.106282"
+      }
+    ]
+  },
+  {
+    "block": "监管制度 · 债权人保护（破产法庭 / 持有人会议）",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "王永钦、薛笑阳",
+        "year": "2022",
+        "journal": "经济研究",
+        "title_en": null,
+        "citation": "王永钦和薛笑阳（2022，经济研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "张凯亮、吕长江",
+        "year": "2025",
+        "journal": "管理世界",
+        "title_en": null,
+        "citation": "张凯亮和吕长江（2025，管理世界）",
+        "doi": "10.19744/j.cnki.11-1235/f.2025.0150"
+      }
+    ]
+  },
+  {
+    "block": "监管制度 · 资管新规 / 偏离度监管 / 去杠杆",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "贾君怡、潘慧峰、宋敏杰",
+        "year": "2025",
+        "journal": "金融研究",
+        "title_en": null,
+        "citation": "贾君怡等（2025，金融研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "胡悦、吴文锋、杜林琳",
+        "year": "2023",
+        "journal": "经济研究",
+        "title_en": null,
+        "citation": "胡悦等（2023，经济研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "郑怡君、吴文锋、胡悦",
+        "year": "2024",
+        "journal": "经济研究",
+        "title_en": null,
+        "citation": "郑怡君等（2024，经济研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "邓伟、夏晗景、刘冲",
+        "year": "2025",
+        "journal": "金融研究",
+        "title_en": null,
+        "citation": "邓伟等（2025，金融研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      }
+    ]
+  },
+  {
+    "block": "统一大市场建设 · 统一司法 / 统一监管 / 统一交易",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "王永钦、刘红劭、薛笑阳",
+        "year": "2026",
+        "journal": "经济研究",
+        "title_en": null,
+        "citation": "王永钦等（2026，经济研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "辛格、王伟同、龙周宏",
+        "year": "2026",
+        "journal": "世界经济",
+        "title_en": null,
+        "citation": "辛格等（2026，世界经济）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "余明桂、安剑锋、郑馨睿、李金洋",
+        "year": "2024",
+        "journal": "管理世界",
+        "title_en": null,
+        "citation": "余明桂等（2024，管理世界）",
+        "doi": "10.3969/j.issn.1002-5502.2024.03.001"
+      }
+    ]
+  },
+  {
+    "block": "市场结构 · 分割与同债不同价",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "Liu, C., Wang, S., Wei, K. C. J., & Zhong, N.",
+        "year": "2019",
+        "journal": "Journal of Empirical Finance",
+        "title_en": "The demand effect of yield-chasing retail investors: Evidence from the Chinese enterprise bond market",
+        "citation": "Liu等（2019, JEF）",
+        "doi": "10.1016/j.jempfin.2018.12.001"
+      }
+    ]
+  },
+  {
+    "block": "中介机构 · 信用评级",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "Livingston, M., Poon, W. P. H., & Zhou, L.",
+        "year": "2018",
+        "journal": "Journal of Banking & Finance",
+        "title_en": "Are Chinese credit ratings relevant? A study of the Chinese bond market and credit rating industry",
+        "citation": "Livingston等（2018, JBF）",
+        "doi": "10.1016/j.jbankfin.2017.09.020"
+      },
+      {
+        "authors": "连立帅、朱松",
+        "year": "2023",
+        "journal": "金融研究",
+        "title_en": null,
+        "citation": "连立帅和朱松（2023，金融研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "Fang, H., Zhang, X., & Luo, R.",
+        "year": "2026",
+        "journal": "Journal of Banking & Finance",
+        "title_en": "Removing mandatory rating requirements and ratings inflation: Evidence from China's corporate debt securities",
+        "citation": "Fang等（2026, JBF）",
+        "doi": "10.1016/j.jbankfin.2026.107818"
+      }
+    ]
+  },
+  {
+    "block": "中介机构 · 评级-审计固定搭配",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "丁璇、杨道广、张新民",
+        "year": "2025",
+        "journal": "金融研究",
+        "title_en": null,
+        "citation": "丁璇等（2025，金融研究）",
+        "doi": null,
+        "note": "未见公开DOI"
+      },
+      {
+        "authors": "Bolton, P., Freixas, X., & Shapiro, J.",
+        "year": "2012",
+        "journal": "Journal of Finance",
+        "title_en": "The credit ratings game",
+        "citation": "Bolton等（2012, JF）",
+        "doi": "10.1111/j.1540-6261.2011.01708.x"
+      }
+    ]
+  },
+  {
+    "block": "中介机构 · 承销商返费 / 担保机构",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "Ding, Y., Xiong, W., & Zhang, J.",
+        "year": "2022",
+        "journal": "Journal of Financial Economics",
+        "title_en": "Issuance overpricing of China's corporate debt securities",
+        "citation": "Ding等（2022, JFE）",
+        "doi": "10.1016/j.jfineco.2021.06.010"
+      },
+      {
+        "authors": "林晚发、卢洁宜、刘岩、宋敏",
+        "year": "2025",
+        "journal": "管理世界",
+        "title_en": null,
+        "citation": "林晚发等（2025，管理世界）",
+        "doi": "10.19744/j.cnki.11-1235/f.2025.0131"
+      }
+    ]
+  },
+  {
+    "block": "发行人特征 · 所有制与隐性担保",
+    "layer": "第二层 · 影响因素",
+    "items": [
+      {
+        "authors": "Geng, Z., & Pan, J.",
+        "year": "2024",
+        "journal": "Journal of Finance",
+        "title_en": "The SOE premium and government support in China's credit market",
+        "citation": "Geng和Pan（2024, JF）",
+        "doi": "10.1111/jofi.13380"
+      }
+    ]
+  },
+  {
+    "block": "理论基石 · 信用风险结构模型",
+    "layer": "底部 · 理论基石",
+    "items": [
+      {
+        "authors": "Merton, R. C.",
+        "year": "1974",
+        "journal": "Journal of Finance",
+        "title_en": "On the pricing of corporate debt: The risk structure of interest rates",
+        "citation": "Merton（1974, JF）",
+        "doi": "10.1111/j.1540-6261.1974.tb03058.x"
+      },
+      {
+        "authors": "Longstaff, F. A., & Schwartz, E. S.",
+        "year": "1995",
+        "journal": "Journal of Finance",
+        "title_en": "A simple approach to valuing risky fixed and floating rate debt",
+        "citation": "Longstaff和Schwartz（1995, JF）",
+        "doi": "10.1111/j.1540-6261.1995.tb04037.x"
+      },
+      {
+        "authors": "He, Z., & Xiong, W.",
+        "year": "2012",
+        "journal": "Journal of Finance",
+        "title_en": "Rollover risk and credit risk",
+        "citation": "He和Xiong（2012, JF）",
+        "doi": "10.1111/j.1540-6261.2012.01721.x"
+      }
+    ]
+  },
+  {
+    "block": "理论基石 · 杠杆周期与抵押品理论",
+    "layer": "底部 · 理论基石",
+    "items": [
+      {
+        "authors": "Geanakoplos, J.",
+        "year": "2010",
+        "journal": "NBER Macroeconomics Annual",
+        "title_en": "The leverage cycle",
+        "citation": "Geanakoplos（2010）",
+        "doi": "10.1086/648285"
+      },
+      {
+        "authors": "Fostel, A., & Geanakoplos, J.",
+        "year": "2015",
+        "journal": "Econometrica",
+        "title_en": "Leverage and default in binomial economies: A complete characterization",
+        "citation": "Fostel和Geanakoplos（2015）",
+        "doi": "10.3982/ECTA11618"
+      },
+      {
+        "authors": "Kermani, A., & Ma, Y.",
+        "year": "2023",
+        "journal": "Quarterly Journal of Economics",
+        "title_en": "Asset specificity of nonfinancial firms",
+        "citation": "Kermani和Ma（2023, QJE）",
+        "doi": "10.1093/qje/qjac030"
+      }
+    ]
+  },
+  {
+    "block": "理论基石 · 契约与债权人保护",
+    "layer": "底部 · 理论基石",
+    "items": [
+      {
+        "authors": "Smith, C. W., & Warner, J. B.",
+        "year": "1979",
+        "journal": "Journal of Financial Economics",
+        "title_en": "On financial contracting: An analysis of bond covenants",
+        "citation": "Smith和Warner（1979, JFE）",
+        "doi": "10.1016/0304-405X(79)90011-4"
+      }
+    ]
+  },
+  {
+    "block": "理论基石 · 评级利益冲突",
+    "layer": "底部 · 理论基石",
+    "items": [
+      {
+        "authors": "Bolton, P., Freixas, X., & Shapiro, J.",
+        "year": "2012",
+        "journal": "Journal of Finance",
+        "title_en": "The credit ratings game",
+        "citation": "Bolton等（2012, JF）",
+        "doi": "10.1111/j.1540-6261.2011.01708.x"
+      }
+    ]
+  },
+  {
+    "block": "理论基石 · 法与金融",
+    "layer": "底部 · 理论基石",
+    "items": [
+      {
+        "authors": "La Porta, R., Lopez-de-Silanes, F., Shleifer, A., & Vishny, R. W.",
+        "year": "1998",
+        "journal": "Journal of Political Economy",
+        "title_en": "Law and finance",
+        "citation": "La Porta等（1998, JPE）",
+        "doi": "10.1086/250042"
+      },
+      {
+        "authors": "Qian, J., & Strahan, P. E.",
+        "year": "2007",
+        "journal": "Journal of Finance",
+        "title_en": "How laws and institutions shape financial contracts: The case of bank loans",
+        "citation": "Qian和Strahan（2007, JF）",
+        "doi": "10.1111/j.1540-6261.2007.01293.x"
+      }
+    ]
+  }
+]
