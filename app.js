@@ -1,4 +1,4 @@
-const state = { active: 'home', query: '', data: { market: null, policies: [], literature: [], projects: [] } };
+const state = { active: 'home', query: '', cnJournal: '全部', data: { market: null, policies: [], literature: [], literature_cn: [], projects: [] } };
 const content = document.querySelector('#content');
 const metrics = document.querySelector('#metrics');
 const officialSources = [
@@ -105,13 +105,51 @@ function renderLiterature() {
   content.innerHTML = html;
 }
 
+/* ---------- 中文文献库 ---------- */
+function renderCnLit() {
+  const all = state.data.literature_cn || [];
+  if (!all.length) { content.innerHTML = '<p class="empty">加载中…</p>'; return; }
+  const total = all.reduce((s, g) => s + g.count, 0);
+  const journals = [...new Set(all.map(g => g.journal))];
+  // 期刊筛选 chips
+  const chipHtml = ['全部', ...journals].map(j => {
+    const n = j === '全部' ? total : (all.find(g => g.journal === j) || {}).count || 0;
+    return `<button class="jchip ${state.cnJournal === j ? 'active' : ''}" data-journal="${esc(j)}">${esc(j)}<span>${n}</span></button>`;
+  }).join('');
+  // 过滤：期刊 + 全局搜索
+  const matched = all
+    .filter(g => state.cnJournal === '全部' || g.journal === state.cnJournal)
+    .map(g => ({
+      ...g,
+      items: g.items.filter(i => matches(`${i.title} ${i.authors} ${i.summary} ${i.year}`))
+    }))
+    .filter(g => g.items.length);
+  const yearsOf = items => { const ys = items.map(i => +i.year).filter(Boolean); return ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : ''; };
+  let html = `<p class="note">中文权威期刊债券研究文献库，共 ${total} 篇（13 种期刊），每篇附完整摘要。支持期刊筛选与关键词检索。</p><div class="jchips">${chipHtml}</div>`;
+  for (const g of matched) {
+    html += `<section class="cnlit-group"><div class="cnlit-head"><h3>${esc(g.journal)}</h3><span class="cnlit-badge">${g.items.length} 篇</span><span class="cnlit-years">${esc(yearsOf(g.items))}</span></div>`;
+    html += g.items.map((i, idx) => `
+      <article class="cnlit-card">
+        <div class="cnlit-main">
+          <h5>${esc(i.title)}</h5>
+          <p class="meta">${esc(i.authors)}<span class="year-tag">${esc(i.year)}</span></p>
+          <p class="cnlit-abs clamp" data-abs>${esc(i.summary)}</p>
+          <button class="abs-toggle" data-toggle>展开摘要 ▾</button>
+        </div>
+        <span class="journal-tag">${esc(g.journal)}</span>
+      </article>`).join('');
+    html += `</section>`;
+  }
+  content.innerHTML = html || '<p class="empty">没有匹配的文献。</p>';
+}
+
 /* ---------- 联网资料源 ---------- */
 function renderSources() {
   content.innerHTML = `<p class="note">以下官方站点用于补齐政策原文、规则修订与市场公告。政策库中每条政策的来源网址均已逐条联网核验。</p><div class="source-grid">${officialSources.map(([name, purpose, url]) => `<a class="source-card" href="${url}" target="_blank" rel="noreferrer"><p class="eyebrow">OFFICIAL SOURCE</p><h3>${name}</h3><p>${purpose}</p><span>打开官网 ↗</span></a>`).join('')}</div>`;
 }
 
 function render() {
-  ({ home: renderHome, policies: renderPolicies, projects: renderProjects, literature: renderLiterature, sources: renderSources }[state.active])();
+  ({ home: renderHome, policies: renderPolicies, projects: renderProjects, literature: renderLiterature, cnlit: renderCnLit, sources: renderSources }[state.active])();
 }
 
 async function chooseView(key) {
@@ -122,28 +160,44 @@ async function chooseView(key) {
 
 /* ---------- 初始化 ---------- */
 async function init() {
-  const [market, policies, literature, projects] = await Promise.all([
+  const [market, policies, literature, literature_cn, projects] = await Promise.all([
     fetch('./data/market.json').then(r => r.json()),
     fetch('./data/policies.json', { cache: 'no-cache' }).then(r => r.json()),
     fetch('./data/literature.json').then(r => r.json()),
+    fetch('./data/literature_cn.json').then(r => r.json()),
     fetch('./data/projects.json').then(r => r.json())
   ]);
-  state.data = { market, policies, literature, projects };
+  state.data = { market, policies, literature, literature_cn, projects };
 
   const nPolicies = policies.length;
   const nWithSource = policies.filter(p => p.sourceUrl).length;
   const nLit = literature.reduce((s, b) => s + b.items.length, 0);
   const nLitDoi = literature.reduce((s, b) => s + b.items.filter(i => i.doi).length, 0);
+  const nCnLit = literature_cn.reduce((s, g) => s + g.count, 0);
+  const nCnJournals = literature_cn.length;
   metrics.innerHTML = `
     <div class="metric"><strong>${nPolicies}</strong><span>政策条目（${nWithSource} 条含来源网址）</span></div>
     <div class="metric"><strong>${projects.length}</strong><span>科研项目（国自科 + 国社科）</span></div>
-    <div class="metric"><strong>${nLit}</strong><span>文献（${nLitDoi} 篇含 DOI）</span></div>
+    <div class="metric"><strong>${nLit}</strong><span>框架文献（${nLitDoi} 篇含 DOI）</span></div>
+    <div class="metric"><strong>${nCnLit}</strong><span>中文顶刊文献（${nCnJournals} 种期刊）</span></div>
     <div class="metric"><strong>8</strong><span>中美市场对比维度</span></div>`;
 
   render();
 }
 
 document.querySelector('.tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) chooseView(b.dataset.view); });
+content.addEventListener('click', e => {
+  // 期刊筛选 chips
+  const chip = e.target.closest('.jchip');
+  if (chip) { state.cnJournal = chip.dataset.journal; renderCnLit(); return; }
+  // 摘要展开/收起
+  const toggle = e.target.closest('[data-toggle]');
+  if (toggle) {
+    const abs = toggle.parentElement.querySelector('[data-abs]');
+    const clamped = abs.classList.toggle('clamp');
+    toggle.textContent = clamped ? '展开摘要 ▾' : '收起摘要 ▴';
+  }
+});
 document.querySelector('#search').addEventListener('input', e => {
   state.query = e.target.value;
   if (state.active === 'home' && state.query) chooseView('policies'); else render();
